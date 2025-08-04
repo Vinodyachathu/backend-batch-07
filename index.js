@@ -40,7 +40,7 @@ const connectionString = "mongodb+srv://admin:123@cluster0.zxvtttc.mongodb.net/?
 
 mongoose.connect(connectionString).then(
     () => {
-        console.log("Database connected")
+        console.log("Database connected Successfully")
     }
 ).catch(
     () => {
